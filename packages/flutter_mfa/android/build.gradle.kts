@@ -2,7 +2,7 @@ group = "com.breaktroughf1.flutter_mfa"
 version = "0.3.0"
 
 buildscript {
-    val kotlinVersion = "2.4.21"
+    val kotlinVersion = "2.5.0"
     repositories {
         google()
         mavenCentral()
